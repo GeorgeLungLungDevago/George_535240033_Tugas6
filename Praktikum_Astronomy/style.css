@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("BG.jpeg");
+    background-size: cover;
+  color: #e6f1ff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #112240;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.date-picker {
+  margin-top: 10px;
+}
+
+.date-picker input,
+.date-picker button {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background-color: #00e5ff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #00e5ff;
+}
+
+main {
+  text-align: center;
+  padding: 20px;
+}
+
+#media-container img,
+#media-container iframe {
+  max-width: 90%;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
